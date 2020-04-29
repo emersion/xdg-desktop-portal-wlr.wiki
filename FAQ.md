@@ -60,15 +60,12 @@ we do not directly support that project.
 
 ## Will this let me share my screen in $electron-app?
 
-Hopefully,
-[soon](https://github.com/electron/electron/issues/10915#issuecomment-614544263).
-Electron is based on Chromium, which does support WebRTC screencasting, but
-special build flags are required to make this possible.
+Hopefully, soon. Electron is based on Chromium, which does support WebRTC
+screencasting, but special build flags are required to make this possible
+on Electron itself.
 
-A branch of electron, named electron-ozone (after the Wayland compatible
-chromium-ozone), has already enabled this flag. Unfortunately, popular apps
-like VSCode, Slack, or Microsoft Teams are buggy or unusable when built against
-this branch.
+You can read more about this
+[here](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility#electron).
 
 ## When I try to share my screen in the browser, I get nothing / a black screen.
 
