@@ -107,6 +107,20 @@ and embedded, but not metadata). The `-r` flag on xdg-desktop-portal is meant
 to "replace a running instance", and will use the new one we are starting after
 the ampersand. Make sure you kill existing instances first before doing this.
 
+You could also create a systemd drop-in config that overrides the ExecStart
+setting for xdpw with the command
+`systemctl --user edit xdg-desktop-portal-wlr.service`. An appropriate edit
+to add the pixel format workaround flag might look like this:
+
+```
+[Service]
+ExecStart=
+ExecStart=/usr/lib/xdg-desktop-portal-wlr -p BGRx
+```
+
+Changes made in this way are easily forgotten about, and flags are subject to
+change in the future, so this approach could cause issues down the line.
+
 To understand the available options, you can run `xdg-desktop-portal-wlr --help`
 
 [PipeWire]: https://gitlab.freedesktop.org/pipewire/pipewire
