@@ -102,14 +102,14 @@ xdpw using this or other CLI options.
 
 ### Electron
 
-While electron is built based on chromium, it does not build with the
+While Electron is built based on chromium, it does not build with the
 ```RTC_USE_PIPEWIRE=true``` flag set, so it currently does not work
 on any distro that we are aware of. There is an effort to build
 electron-ozone based on chromium-ozone, which will be a Wayland-native
 version of electron. The most recent builds of electron-ozone
 [include this flag](https://github.com/electron/electron/issues/10915#issuecomment-614544263)
 , but they are currently very unstable and will not be usable for most
-mainstream electron apps (VSCode, MS Teams, Slack, etc.)
+mainstream Electron apps (VSCode, MS Teams, Slack, etc.)
 
 ## obs-xdg-portal
 
