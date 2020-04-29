@@ -1,5 +1,3 @@
-# Screencast Compatibility Guide
-
 This guide contains information on applications compatible with
 xdg-desktop-portal-wlr. If screencasting works for you in some applications,
 but not others, please review this guide.
