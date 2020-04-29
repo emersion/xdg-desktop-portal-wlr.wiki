@@ -116,5 +116,5 @@ To understand the available options, you can run `xdg-desktop-portal-wlr --help`
 [feedback for zoom]: https://zoom.us/feed
 [gnome-dbus-emulation-wlr]: https://gitlab.com/jamedjo/gnome-dbus-emulation-wlr
 [better output selection]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/12
-[screencast compatibility guide]: docs/screencast-compatibility.md
+[screencast compatibility guide]: https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility
 [to be fixed in the future]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/23
