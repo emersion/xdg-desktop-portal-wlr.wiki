@@ -98,7 +98,7 @@ value set for XDG_CURRENT_DESKTOP, you don't need to do anything.
 
 You need to run xdpw like this:
 
-```/usr/lib/xdg-desktop-portal -r & xdg-desktop-portal-wlr [OPTION...]```
+```/usr/lib/xdg-desktop-portal -r & /usr/lib/xdg-desktop-portal-wlr [OPTION...]```
 
 because xdg-desktop-portal needs to be aware of the implementation instance in
 order to correctly advertise certain properties, like whether or not xdpw
@@ -122,7 +122,8 @@ ExecStart=/usr/lib/xdg-desktop-portal-wlr OPTIONS...
 Changes made in this way are easily forgotten about, and flags are subject to
 change in the future, so this approach could cause issues down the line.
 
-To understand the available options, you can run `xdg-desktop-portal-wlr --help`
+To understand the available options, you can run
+`/usr/lib/xdg-desktop-portal-wlr --help`
 
 [PipeWire]: https://gitlab.freedesktop.org/pipewire/pipewire
 [feedback for zoom]: https://zoom.us/feed
