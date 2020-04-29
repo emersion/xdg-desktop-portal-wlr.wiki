@@ -110,12 +110,13 @@ the ampersand. Make sure you kill existing instances first before doing this.
 You could also create a systemd drop-in config that overrides the ExecStart
 setting for xdpw with the command
 `systemctl --user edit xdg-desktop-portal-wlr.service`. An appropriate edit
-to add the pixel format workaround flag might look like this:
+to add a CLI option might look like this (where you should replace OPTIONS
+with the flags you need):
 
 ```
 [Service]
 ExecStart=
-ExecStart=/usr/lib/xdg-desktop-portal-wlr -p BGRx
+ExecStart=/usr/lib/xdg-desktop-portal-wlr OPTIONS...
 ```
 
 Changes made in this way are easily forgotten about, and flags are subject to
