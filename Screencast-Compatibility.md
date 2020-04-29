@@ -100,7 +100,7 @@ xdpw using this or other CLI options.
   </tbody>
 </table>
 
-### electron
+### Electron
 
 While electron is built based on chromium, it does not build with the
 ```RTC_USE_PIPEWIRE=true``` flag set, so it currently does not work
