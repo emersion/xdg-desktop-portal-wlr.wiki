@@ -97,6 +97,16 @@ xdpw using this or other CLI options.
       <td>No</td>
       <td>Appropriate patching has not been done to enable pipewire support</td>
     </tr>
+    <tr>
+      <td>Debian (Buster)</td>
+      <td>
+        <a href='https://packages.debian.org/buster/chromium'>
+          chromium
+        </a>
+      </td>
+      <td>No</td>
+      <td><a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=954824&trim=no&boring=yes">#954824</a></td>
+    </tr>
   </tbody>
 </table>
 
