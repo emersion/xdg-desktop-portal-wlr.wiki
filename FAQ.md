@@ -25,13 +25,17 @@ xdg-desktop-portal screencast API.
 ## What version of PipeWire do I need?
 
 PipeWire 0.3 is the latest stable version of the API we use to provide video,
-so you will need to use a version of the PipeWire daemon greater than 0.3. Many
-applications still build against the PipeWire 0.2 libraries. The Pipewire 0.3
-daemon is backwards compatible with pipewire 0.2 consumers, but you may need to
+so you will need to use a version of the PipeWire daemon greater than 0.3. It
+is strongly encouraged that you use a version newer than 0.3.3 to avoid an
+upstream bug that may require you to restart the PipeWire daemon due to
+intermittent segfaults in the pipewire-media-session child process (caused
+occasionally when cast clients close their connections).
+
+Many applications still build against PipeWire 0.2. The PipeWire 0.3 daemon
+is backwards compatible with PipeWire 0.2 consumers, but you may need to
 install the libraries from PipeWire 0.2 in addition to the full PipeWire 0.3
-package. Some distros that currently package PipeWire 0.3, provide compat
-packages (libpipewire02 in the case of Arch Linux), to support applications
-like Chrome and Firefox which are still built against PipeWire 0.2.
+package. Some distros provide compat packages (libpipewire02 in the case of
+Arch Linux), to support these older clients.
 
 ## Will this let me share individual windows?
 
