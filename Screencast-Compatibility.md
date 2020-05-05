@@ -19,15 +19,6 @@ No matter what browser you are using, the WebRTC code will check that the
 environment variable  ```XDG_SESSION_TYPE=wayland``` is set
 in order to function.
 
-Additionally, there is a compatibility issue related to pixelformats that
-currently requires the flag ```-p BGRx``` to be added to xdg-desktop-portal-wlr
-in order to get WebRTC to correctly negotiate a pipewire stream. Support for
-additional pixel formats in WebRTC will fix this issue, but we are also
-discussing being more liberal about the formats we claim. You can read more
-about that [here](https://github.com/emersion/xdg-desktop-portal-wlr/issues/23).
-For now, read this [answer about flags] in the FAQ to see how to properly run
-xdpw using this or other CLI options.
-
 ### Browsers
 
 <table>
