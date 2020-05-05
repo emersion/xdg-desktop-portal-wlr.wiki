@@ -76,10 +76,11 @@ You can read more about this
 This could be one of many things:
 
   - Your browser isn't built with the RTC_USE_PIPEWIRE=true flag
-  - You haven't set the appropriate chrome://flags flag (chromium only)
-  - You haven't started xdpw with the appropriate pixelformat workaround CLI
-  option ([to be fixed in the future])
   - You haven't set XDG_SESSION_TYPE=wayland before starting your browser
+  - You haven't set the appropriate chrome://flags flag (chromium only)
+  - ~~You haven't started xdpw with the appropriate pixelformat workaround CLI
+  option ([to be fixed in the future])~~
+    - This was fixed in [PR #33]
 
 You should read the [screencast compatibility guide] first, specifically the
 WebRTC section. Come see us in #sway on freenode if you think you have an issue
@@ -135,3 +136,4 @@ To understand the available options, you can run
 [better output selection]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/12
 [screencast compatibility guide]: https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility
 [to be fixed in the future]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/23
+[PR #33]: https://github.com/emersion/xdg-desktop-portal-wlr/pull/33
