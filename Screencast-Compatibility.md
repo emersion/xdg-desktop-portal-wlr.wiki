@@ -39,7 +39,7 @@ in order to function.
       <td>Yes</td>
       <td>
         Tested version 81.0.4044.122, requires a feature toggle set in
-        chrome://flags search for pipewire to find it
+        chrome://flags search for pipewire to find it. Requires libpipewire02 installed.
       </td>
     </tr>
     <tr>
