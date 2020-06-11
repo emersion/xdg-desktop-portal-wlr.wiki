@@ -85,8 +85,8 @@ in order to function.
           firefox
         </a>
       </td>
-      <td>No</td>
-      <td>Appropriate patching has not been done to enable pipewire support</td>
+      <td>Yes</td>
+      <td>As of 2020-06-11, only Firefox in the <code>edge</code> rolling release is patched to support pipewrie and <code>xdg-desktop-portal-wlr</code> is in <code>testing</code> repo</td>
     </tr>
     <tr>
       <td>Debian (Buster)</td>
