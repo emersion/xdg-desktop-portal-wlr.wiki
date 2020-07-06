@@ -89,14 +89,33 @@ in order to function.
       <td>As of 2020-06-11, only Firefox in the <code>edge</code> rolling release is patched to support pipewrie and <code>xdg-desktop-portal-wlr</code> is in <code>testing</code> repo</td>
     </tr>
     <tr>
+      <td rowspan=2>OpenSuse (Tumbleweed)</td>
+      <td>
+        <a href='https://build.opensuse.org/package/show/openSUSE:Factory/chromium'>
+          chromium
+        </a>
+      </td>
+      <td>Yes</td>
+      <td><a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/chromium/build-with-pipewire-0.3.patch?expand=1">Pipewire 0.3 Patch</a></td>
+    </tr>
+    <tr>
+      <td>
+        <a href='https://build.opensuse.org/package/show/openSUSE:Factory/MozillaFirefox'>
+          firefox
+        </a>
+      </td>
+      <td>Should Work (waiting on latest patches)</td>
+      <td><a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a></td>
+    </tr>
+    <tr>
       <td>Debian (Buster)</td>
       <td>
         <a href='https://packages.debian.org/buster/chromium'>
           chromium
         </a>
       </td>
-      <td>No</td>
-      <td><a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=954824&trim=no&boring=yes">#954824</a></td>
+      <td>Unsure</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
