@@ -123,8 +123,11 @@ in order to function.
           firefox
         </a>
       </td>
-      <td>Should Work (waiting on latest patches)</td>
-      <td><a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a></td>
+      <td>Patched, but in a broken way</td>
+      <td>
+        <a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a>
+        <br />
+        <a href="https://build.opensuse.org/package/view_file/mozilla:Factory/MozillaFirefox/MozillaFirefox.spec?expand=1">Line 71 won't work for Tumbleweed</a></td>
     </tr>
     <tr>
       <td rowspan=2>Debian</td>
