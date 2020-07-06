@@ -127,14 +127,23 @@ in order to function.
       <td><a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a></td>
     </tr>
     <tr>
-      <td>Debian (Buster)</td>
+      <td rowspan=2>Debian</td>
       <td>
-        <a href='https://packages.debian.org/buster/chromium'>
+        <a href='https://salsa.debian.org/chromium-team/chromium/'>
           chromium
         </a>
       </td>
-      <td>Unsure</td>
-      <td></td>
+      <td>No?</td>
+      <td>Doesn't appear patched with build flag</td>
+    </tr>
+    <tr>
+      <td>
+        <a href='https://salsa.debian.org/mozilla-team/firefox'>
+          firefox
+        </a>
+      </td>
+      <td>No?</td>
+      <td>Doesn't appear patched with build flag</td>
     </tr>
   </tbody>
 </table>
