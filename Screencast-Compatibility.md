@@ -127,7 +127,7 @@ in order to function.
       <td>
         <a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a>
         <br />
-        <a href="https://build.opensuse.org/package/view_file/mozilla:Factory/MozillaFirefox/MozillaFirefox.spec?expand=1">Line 71 won't work for Tumbleweed</a></td>
+        <a href="https://bugzilla.opensuse.org/show_bug.cgi?id=1172903#c20">Bad version check?</a></td>
     </tr>
     <tr>
       <td rowspan=2>Debian</td>
