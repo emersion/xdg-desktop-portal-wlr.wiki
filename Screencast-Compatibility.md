@@ -89,6 +89,25 @@ in order to function.
       <td>As of 2020-06-11, only Firefox in the <code>edge</code> rolling release is patched to support pipewrie and <code>xdg-desktop-portal-wlr</code> is in <code>testing</code> repo</td>
     </tr>
     <tr>
+      <td rowspan=2>Fedora</td>
+      <td>
+        <a href='https://src.fedoraproject.org/rpms/chromium'>
+          chromium
+        </a>
+      </td>
+      <td>Yes</td>
+      <td><a href="https://src.fedoraproject.org/rpms/chromium/blob/master/f/chromium.spec#_1004">Build Flag</a></td>
+    </tr>
+    <tr>
+      <td>
+        <a href='https://src.fedoraproject.org/rpms/firefox'>
+          firefox
+        </a>
+      </td>
+      <td>Yes</td>
+      <td><a href="https://src.fedoraproject.org/rpms/firefox/blob/master/f/firefox-pipewire-0-3.patch">Pipewire 0.3 Patch</a></td>
+    </tr>
+    <tr>
       <td rowspan=2>OpenSuse (Tumbleweed)</td>
       <td>
         <a href='https://build.opensuse.org/package/show/openSUSE:Factory/chromium'>
