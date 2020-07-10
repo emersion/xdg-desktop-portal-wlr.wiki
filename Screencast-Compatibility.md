@@ -108,6 +108,21 @@ in order to function.
       <td><a href="https://src.fedoraproject.org/rpms/firefox/blob/master/f/firefox-pipewire-0-3.patch">Pipewire 0.3 Patch</a></td>
     </tr>
     <tr>
+      <td rowspan=1>Gentoo</td>
+      <td><a href='https://packages.gentoo.org/packages/www-client/firefox'>firefox</td>
+      <td>Yes</td>
+      <td>
+        Tested 78.0.2<br>
+        This assumes xdg-desktop-portal and xdg-desktop-portal-wlr are installed / tested / running.<br>
+        Requires the following flags to be set.<br>
+        <code>
+          mkdir -p /etc/portage/profile/package.use.mask && echo 'www-client/firefox -screencast' >> /etc/portage/profile/package.use.mask/firefox
+        </code>
+        <br><br>
+        <code>mkdir -p /etc/portage/package.use && echo 'www-client/firefox screencast' >> /etc/portage/package.use/firefox</code>
+      </td>
+    </tr>
+    <tr>
       <td rowspan=2>OpenSuse (Tumbleweed)</td>
       <td>
         <a href='https://build.opensuse.org/package/show/openSUSE:Factory/chromium'>
