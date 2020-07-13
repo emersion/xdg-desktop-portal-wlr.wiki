@@ -138,11 +138,11 @@ in order to function.
           firefox
         </a>
       </td>
-      <td>Patched, but in a broken way</td>
+      <td>Patched in devel project</td>
       <td>
         <a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a>
         <br />
-        <a href="https://bugzilla.opensuse.org/show_bug.cgi?id=1172903#c20">Bad version check?</a></td>
+        Patched in <a href="https://build.opensuse.org/package/show/mozilla:Factory/MozillaFirefox"><code>mozilla:Factory</code></a>. Patch in <code>openSUSE:Factory</code> is currently <a href="https://build.opensuse.org/request/show/819120">in review.</a></td>
     </tr>
     <tr>
       <td rowspan=2>Debian</td>
