@@ -117,6 +117,7 @@ in order to function.
           <li>media-video/pipewire-0.3.6</li>
           <li>sys-apps/xdg-desktop-portal-1.7.2[screencast]</li>
           <li>gui-libs/xdg-desktop-portal-wlr-9999</li>
+          <li>gui-wm/sway-1.4-r2</li>
           <li>www-client/firefox-78.0.2[screencast]</li>
         </ul>
         Use xdp-screen-cast.py to make sure that xdg-desktop-portal and xdg-desktop-portal-wlr are running and work.<br>
