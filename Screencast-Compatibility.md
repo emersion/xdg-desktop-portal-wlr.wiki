@@ -112,9 +112,15 @@ in order to function.
       <td><a href='https://packages.gentoo.org/packages/www-client/firefox'>firefox</td>
       <td>Yes</td>
       <td>
-        Tested 78.0.2<br>
-        This assumes xdg-desktop-portal and xdg-desktop-portal-wlr are installed / tested / running.<br>
-        Requires the following flags to be set.<br>
+        Tested using:
+        <ul>
+          <li>media-video/pipewire-0.3.6</li>
+          <li>sys-apps/xdg-desktop-portal-1.7.2[screencast]</li>
+          <li>gui-libs/xdg-desktop-portal-wlr-9999</li>
+          <li>www-client/firefox-78.0.2[screencast]</li>
+        </ul>
+        Use xdp-screen-cast.py to make sure that xdg-desktop-portal and xdg-desktop-portal-wlr are running and work.<br>
+        Requires the "screencast" USE-flag to be set for Firefox, which is still masked:<br>
         <code>
           mkdir -p /etc/portage/profile/package.use.mask && echo 'www-client/firefox -screencast' >> /etc/portage/profile/package.use.mask/firefox
         </code>
