@@ -130,19 +130,18 @@ in order to function.
       </td>
     </tr>
     <tr>
-      <td rowspan=3>OpenSuse (Tumbleweed)</td>
-      <td>xdpw</td>
-      <td>In devel project</td>
-      <td>In <a href="https://build.opensuse.org/package/show/X11:Wayland/xdg-desktop-portal-wlr"><code>X11:Wayland</code></a>. Submission to <code>openSUSE:Factory</code> is currently <a href="https://build.opensuse.org/request/show/820843">in review.</a></td>
-    </tr>
-    <tr>
+      <td rowspan=2>OpenSuse (Tumbleweed)</td>
       <td>
         <a href='https://build.opensuse.org/package/show/openSUSE:Factory/chromium'>
           chromium
         </a>
       </td>
       <td>Yes</td>
-      <td><a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/chromium/build-with-pipewire-0.3.patch?expand=1">Pipewire 0.3 Patch</a></td>
+      <td>
+        <a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/chromium/build-with-pipewire-0.3.patch?expand=1">Pipewire 0.3 Patch</a>
+        <br>
+        A <code>libpipewire0_2</code> package containing the Pipewire 0.2 client library is also available, so that binaries like Chrome and Electron apps that can't be patched to use Pipewire 0.3 can still work.
+      </td>
     </tr>
     <tr>
       <td>
@@ -150,11 +149,10 @@ in order to function.
           firefox
         </a>
       </td>
-      <td>Patched in devel project</td>
+      <td>Yes</td>
       <td>
         <a href="https://build.opensuse.org/package/view_file/openSUSE:Factory/MozillaFirefox/mozilla-pipewire-0-3.patch?expand=1">Pipewire 0.3 Patch</a>
-        <br />
-        Patched in <a href="https://build.opensuse.org/package/show/mozilla:Factory/MozillaFirefox"><code>mozilla:Factory</code></a>. Submission to <code>openSUSE:Factory</code> is currently <a href="https://build.opensuse.org/request/show/820688">in review.</a></td>
+      </td>
     </tr>
     <tr>
       <td rowspan=2>Debian</td>
