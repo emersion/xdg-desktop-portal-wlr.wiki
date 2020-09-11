@@ -161,8 +161,8 @@ in order to function.
           chromium
         </a>
       </td>
-      <td>No?</td>
-      <td>Doesn't appear patched with build flag</td>
+      <td>Not yet</td>
+      <td>Debian now ships pipewire 0.3 in unstable, meaning only a patch to Chromium is required. <a href='https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=954824'>Relevant issue</a></td>
     </tr>
     <tr>
       <td>
@@ -171,7 +171,7 @@ in order to function.
         </a>
       </td>
       <td>Not yet</td>
-      <td>Debian now ships pipewire 0.3, meaning only a patch to FF is required. <a href='https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=960645'>Relevant issue.</a></td>
+      <td>Debian now ships pipewire 0.3 in unstable, meaning only a patch to FF is required. <a href='https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=960645'>Relevant issue</a></td>
     </tr>
   </tbody>
 </table>
