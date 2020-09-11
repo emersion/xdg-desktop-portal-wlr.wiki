@@ -170,8 +170,8 @@ in order to function.
           firefox
         </a>
       </td>
-      <td>No?</td>
-      <td>Doesn't appear patched with build flag</td>
+      <td>Not yet</td>
+      <td>Debian now ships pipewire 0.3, meaning only a patch to FF is required. <a href='https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=960645'>Relevant issue.</a></td>
     </tr>
   </tbody>
 </table>
