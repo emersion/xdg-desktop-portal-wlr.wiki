@@ -30,7 +30,7 @@ in order to function.
   </thead>
   <tbody>
     <tr>
-      <td rowspan=3>Arch</td>
+      <td rowspan=4>Arch</td>
       <td>
         <a href='https://www.archlinux.org/packages/extra/x86_64/chromium/'>
           chromium
@@ -40,6 +40,17 @@ in order to function.
       <td>
         Tested version 81.0.4044.122, requires a feature toggle set in
         chrome://flags search for pipewire to find it. Requires libpipewire02 installed.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href='https://aur.archlinux.org/packages/firefox-wayland-hg/'>
+          firefox-wayland-hg
+        </a>
+      </td>
+      <td>Yes</td>
+      <td>
+        Minimal patch against hg trunk. Daily builds available from <a href='https://lonewolf.pedrohlc.com/chaotic-aur'>chaotic-aur</a>
       </td>
     </tr>
     <tr>
