@@ -75,7 +75,7 @@ in order to function.
       <td>
         Minimally patches upstream Firefox, doesn't have the correct build
         flags due to
-        <a href='https://bugzilla.mozilla.org/show_bug.cgi?id=1430775'>
+        <a href='https://bugzilla.mozilla.org/show_bug.cgi?id=1672944'>
           this upstream issue
         </a>
       </td>
