@@ -11,12 +11,12 @@ test this functionality using the [getUserMedia Test Page] over on
 Mozilla's GitHub.
 
 WebRTC contains support for xdg-desktop-portal based screen casting, but
-requires a special build flag`RTC_USE_PIPEWIRE=true
+requires a special build flag `RTC_USE_PIPEWIRE=true`
 in order to be included. Some distros build their browsers with this
 flag and some do not.
 
 No matter what browser you are using, the WebRTC code will check that the
-environment variable  XDG_SESSION_TYPE=wayland is set
+environment variable `XDG_SESSION_TYPE=wayland` is set
 in order to use xdg-desktop-portal.
 
 ### Browsers
