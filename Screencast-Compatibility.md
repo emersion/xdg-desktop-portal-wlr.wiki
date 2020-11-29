@@ -119,7 +119,7 @@ in order to use xdg-desktop-portal.
       <td><a href="https://src.fedoraproject.org/rpms/firefox/blob/master/f/firefox-pipewire-0-3.patch">Pipewire 0.3 Patch</a></td>
     </tr>
     <tr>
-      <td rowspan=1>Gentoo</td>
+      <td rowspan=2>Gentoo</td>
       <td><a href='https://packages.gentoo.org/packages/www-client/firefox'>firefox</td>
       <td>Yes</td>
       <td>
@@ -138,6 +138,17 @@ in order to use xdg-desktop-portal.
         </code>
         <br><br>
         <code>mkdir -p /etc/portage/package.use && echo 'www-client/firefox screencast' >> /etc/portage/package.use/firefox</code>
+      </td>
+    </tr>
+    <tr>
+      <td><a href='https://packages.gentoo.org/packages/www-client/chromium'>chromium</td>
+      <td>Partial</td>
+      <td>
+        Tested using:
+        <ul>
+          <li><a href="https://packages.gentoo.org/packages/media-video/pipewire">media-video/pipewire-0.2.7</a></li>
+        </ul>
+        Gentoo does not enable any Pipewire support in its Chromium package by default but the user can enable it themselves by setting <code>EXTRA_GN='rtc_use_pipewire=true'</code> via portage's package.env. Chromium is only compatible with media-video/pipewire:0/0.2 which cannot be co-installed with media-video/pipewire:0/0.3.
       </td>
     </tr>
     <tr>
