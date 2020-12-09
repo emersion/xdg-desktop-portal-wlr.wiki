@@ -97,7 +97,7 @@ in order to use xdg-desktop-portal.
         </a>
       </td>
       <td>Yes</td>
-      <td>As of 2020-06-11, only Firefox in the <code>edge</code> rolling release is patched to support pipewrie and <code>xdg-desktop-portal-wlr</code> is in <code>testing</code> repo</td>
+      <td></td>
     </tr>
     <tr>
       <td rowspan=2>Fedora</td>
