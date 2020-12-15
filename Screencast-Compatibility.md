@@ -71,13 +71,9 @@ in order to use xdg-desktop-portal.
           firefox
         </a>
       </td>
-      <td>No</td>
+      <td>Yes</td>
       <td>
-        Minimally patches upstream Firefox, doesn't have the correct build
-        flags due to
-        <a href='https://bugzilla.mozilla.org/show_bug.cgi?id=1672944'>
-          this upstream issue
-        </a>
+        Works out of the box since package version 84.0-1.
       </td>
     </tr>
     <tr>
