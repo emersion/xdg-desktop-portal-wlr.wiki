@@ -17,7 +17,8 @@ flag and some do not.
 
 No matter what browser you are using, the WebRTC code will check that the
 environment variable `XDG_SESSION_TYPE=wayland` is set
-in order to use xdg-desktop-portal.
+in order to use xdg-desktop-portal. It is set automatically when recent
+versions of `wlroots` and `systemd` are in use.
 
 ### Browsers
 
