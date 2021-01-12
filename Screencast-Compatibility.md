@@ -189,8 +189,8 @@ versions of `wlroots` and `systemd` are in use.
           firefox
         </a>
       </td>
-      <td>Not yet</td>
-      <td>Debian now ships pipewire 0.3 in unstable, meaning only a patch to FF is required. <a href='https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=960645'>Relevant issue</a></td>
+      <td>Yes</td>
+      <td>Works out of the box since package version 84.0-1.</td>
     </tr>
   </tbody>
 </table>
