@@ -39,10 +39,7 @@ Arch Linux), to support these older clients.
 
 ## Will this let me share individual windows?
 
-No, only entire outputs. It would take significant work in wlroots, and likely
-a new protocol, to make this possible. A second rendering pass would be
-required, which would significantly reduce wlroots performance, so this may
-not be implemented any time soon (or ever).
+No, only entire outputs. In the future this may be supported, see https://github.com/swaywm/wlr-protocols/issues/93 and https://github.com/emersion/xdg-desktop-portal-wlr/issues/12, but we have no development timeline. 
 
 ## Will this let me share all of my outputs/displays at once?
 
