@@ -39,7 +39,7 @@ Arch Linux), to support these older clients.
 
 ## Will this let me share individual windows?
 
-No, only entire outputs. In the future this may be supported, https://github.com/emersion/xdg-desktop-portal-wlr/issues/12, but we have no development timeline. 
+No, only entire outputs. In the future this may be supported in some capacity by allowing selection of regions of the screen, see https://github.com/emersion/xdg-desktop-portal-wlr/issues/12, but we have no development timeline. 
 
 ## Will this let me share all of my outputs/displays at once?
 
