@@ -216,14 +216,16 @@ versions of `wlroots` and `systemd` are in use.
 
 ### Electron
 
-While Electron is built based on chromium, it does not build with the
-```RTC_USE_PIPEWIRE=true``` flag set, so it currently does not work
-on any distro that we are aware of. There is an effort to build
-electron-ozone based on chromium-ozone, which will be a Wayland-native
-version of electron. The most recent builds of electron-ozone
-[include this flag](https://github.com/electron/electron/issues/10915#issuecomment-614544263)
-, but they are currently very unstable and will not be usable for most
-mainstream Electron apps (VSCode, MS Teams, Slack, etc.)
+https://github.com/electron/electron/pull/26022 has landed which means
+wayland support is now included in Electron 12! However, you might still
+need to use `--enable-features=UseOzonePlatform --ozone-platform=wayland`
+when running electron to take advantage of this.
+
+For pipewire support, the `--enable-features=WebRTCPipeWireCapturer` flag
+will also be required on Electron until that flag is removed from Chromium
+upstream. Many closed source Electron apps (MS VSCode, MS Teams, Slack, etc.)
+still may not be built using a new enough version of Electron or the correct
+flags for this feature (or wayland support in general) to work out of the box.
 
 ## obs-xdg-portal
 
