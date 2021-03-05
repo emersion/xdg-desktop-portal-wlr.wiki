@@ -39,7 +39,10 @@ Arch Linux), to support these older clients.
 
 ## Will this let me share individual windows?
 
-No, only entire outputs. In the future this may be supported in some capacity by allowing selection of regions of the screen, see https://github.com/emersion/xdg-desktop-portal-wlr/issues/12, but we have no development timeline. 
+No, only entire outputs. In the future this may be supported in some
+capacity by allowing selection of regions of the screen, see
+https://github.com/emersion/xdg-desktop-portal-wlr/issues/12, but we have
+no development timeline. 
 
 ## Will this let me share all of my outputs/displays at once?
 
@@ -98,30 +101,39 @@ value set for XDG_CURRENT_DESKTOP, you don't need to do anything.
 
 ## But I need to use a CLI flag, why can't I just run xdpw directly?
 
-You need to run xdpw like this:
+Many flags now have corresponding config file entries. This is the preferred
+way to change settings for xdpw, but for some things like changing the log
+verbosity, you may still need to use a flag.
 
-```/usr/lib/xdg-desktop-portal -r & /usr/lib/xdg-desktop-portal-wlr [OPTION...]```
+xdpw is installed in `libexecdir`, which is often `/usr/lib/` or `/usr/libexec/`.
+This will be distro specific and you should determine where it lives based on
+your specific system. The rest of this answer assumes that xdpw is installed at
+`/usr/lib`.
 
-because xdg-desktop-portal needs to be aware of the implementation instance in
-order to correctly advertise certain properties, like whether or not xdpw
-supports window sharing (it doesn't) or what cursor modes are supported (none
-and embedded, but not metadata). The `-r` flag on xdg-desktop-portal is meant
-to "replace a running instance", and will use the new one we are starting after
-the ampersand. Make sure you kill existing instances first before doing this.
+If you'd like to start xdpw from the command line, you can do so with the `-r`
+flag, which will replace any existing running instance with the new one that you
+are starting:
+
+```/usr/lib/xdg-desktop-portal-wlr -r [OPTIONS...]```
+
+You may want to go up a level and replace xdg-desktop-portal too, which is useful
+if you want to see its logs (with the -v flag). This can show you whether or not
+xdpw is being recognized by xdp at all:
+
+```/usr/lib/xdg-desktop-portal -r -v & /usr/lib/xdg-desktop-portal-wlr -r [OPTIONS...]```
 
 You could also create a systemd drop-in config that overrides the ExecStart
 setting for xdpw with the command
 `systemctl --user edit xdg-desktop-portal-wlr.service`. An appropriate edit
-to add a CLI option might look like this (where you should replace OPTIONS
-with the flags you need):
+to add a CLI option might look like this:
 
 ```
 [Service]
 ExecStart=
-ExecStart=/usr/lib/xdg-desktop-portal-wlr OPTIONS...
+ExecStart=/usr/lib/xdg-desktop-portal-wlr [OPTIONS...]
 ```
 
-Changes made in this way are easily forgotten about, and flags are subject to
+Changes made in this way are easily forgotten about, and flags might
 change in the future, so this approach could cause issues down the line.
 
 To understand the available options, you can run
