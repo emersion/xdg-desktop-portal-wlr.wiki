@@ -78,6 +78,7 @@ This could be one of many things:
   - Your browser isn't built with the RTC_USE_PIPEWIRE=true flag
   - You haven't set XDG_SESSION_TYPE=wayland before starting your browser
   - You haven't set the appropriate chrome://flags flag (chromium only)
+  - pipewire-media-session daemon is not installed (some distros package it separately)
   - ~~You haven't started xdpw with the appropriate pixelformat workaround CLI
   option ([to be fixed in the future])~~
     - This was fixed in [PR #33]
