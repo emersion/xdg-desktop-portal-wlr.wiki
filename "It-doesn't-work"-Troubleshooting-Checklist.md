@@ -9,6 +9,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
     For Firefox, ensure the `media.peerconnection.enabled` flag in `about:config` is set to `true` and not `false`.
 
     For Chromium, ensure the `WebRTC PipeWire support` flag at `chrome://flags/#enable-webrtc-pipewire-capturer` is set to `Enabled`.
+    - On Arch, make sure you have the `libpipewire02` package installed.
 
 1. Is the PipeWire service running?
 
