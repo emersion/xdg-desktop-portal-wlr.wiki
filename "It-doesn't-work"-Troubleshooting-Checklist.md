@@ -30,7 +30,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
     # Import the WAYLAND_DISPLAY env var from sway into the systemd user session.
     dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
 
-    # Restart the xdpw stack so that it recognizes the new env var.
+    # Stop any services that are running, so that they receive the new env var when they restart.
     systemctl --user stop pipewire xdg-desktop-portal xdg-desktop-portal-wlr
     ```
 
