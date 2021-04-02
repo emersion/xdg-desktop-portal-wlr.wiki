@@ -4,12 +4,11 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
 1. Does the screen-sharing application support PipeWire for screen-sharing?
 
-    For Firefox and Chromium, upstream's binaries link to the PipeWire 0.2 client library, whereas your actual PipeWire service is likely to be 0.3. Alternatively, some distros patch Firefox and/or Chromium to use PipeWire 0.3 directly. In the former case, check if your distro has a package for the PipeWire compat client library; this library allows programs to use the 0.2 client API to talk to the 0.3 service.
+    For Firefox and Chromium, upstream's binaries link to the PipeWire 0.2 client library, whereas your actual PipeWire service is likely to be 0.3. If this is the case for you, check if your distro has a package for the PipeWire compat client library; this library allows programs to use the 0.2 client API to talk to the 0.3 service. Alternatively, some distros patch Firefox and/or Chromium to use PipeWire 0.3 directly. Check [this table](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility#browsers) for what your distro does.
 
-    For Firefox, ensure the `media.peerconnection.enabled` flag in `about:config` is set to `true` and not `false`.
+    For Firefox, also ensure the `media.peerconnection.enabled` flag in `about:config` is set to `true` and not `false`.
 
-    For Chromium, ensure the `WebRTC PipeWire support` flag at `chrome://flags/#enable-webrtc-pipewire-capturer` is set to `Enabled`.
-    - On Arch, make sure you have the `libpipewire02` package installed.
+    For Chromium, also ensure the `WebRTC PipeWire support` flag at `chrome://flags/#enable-webrtc-pipewire-capturer` is set to `Enabled`.
 
 1. Is the PipeWire service running?
 
@@ -43,4 +42,4 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     If multiple portals are installed (GNOME, KDE, etc), the xdp service looks at the `XDG_CURRENT_DESKTOP` env var to know which portal to use. Just like the `WAYLAND_DISPLAY` env var above, this env var needs to be defined on the xdp service. Technically this is only necessary if you have multiple portals installed, but it's a good idea to set it anyway.
 
-    It's also a good idea to define `XDG_CURRENT_DESKTOP=sway` in the shell that you used to start sway, because some applications also benefit from having the env var set.
+    It's also a good idea to define `XDG_CURRENT_DESKTOP=sway` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
