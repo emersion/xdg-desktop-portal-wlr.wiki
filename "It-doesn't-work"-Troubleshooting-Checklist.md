@@ -51,3 +51,5 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
     If multiple portals are installed (GNOME, KDE, xdpw, etc), the xdp service looks at the `XDG_CURRENT_DESKTOP` env var to know which portal to use. Just like the `WAYLAND_DISPLAY` env var above, this env var needs to be defined on the xdp service. Technically this is only necessary if you have multiple portals installed, but it's a good idea to set it anyway.
 
     It's also a good idea to define `XDG_CURRENT_DESKTOP=$compositor_name` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
+
+1. Is `pipewire-media-session` available as a separate package in your distribution? Some distributions (like Arch) have a separate package for it. Screencasts will be stuck in the "paused" state without a session manager.
