@@ -47,7 +47,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     You should use your compositor's method for autostart commands to run those commands when the compositor starts:
 
-    - For sway, put them in a script that is `exec`d from your sway config. Because the two commands must run in sequence, you should put them in a script rather than `exec`ing them individually, since sway runs individual `exec`'d commands in parallel.
+    - For sway, put them in a script that is `exec`d from your sway config. Because the commands must run in sequence, you should put them in a script rather than `exec`ing them individually, since sway runs individual `exec`'d commands in parallel.
 
     - For Wayfire, TODO EDIT ME IF YOU KNOW HOW.
 
@@ -55,7 +55,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
 1. Does the xdp service know what your compositor is?
 
-    `< "/proc/$(pidof xdg-desktop-portal)/environ" tr '\0' '\n' | grep '^XDG_CURRENT_DESKTOP='` should print `XDG_CURRENT_DESKTOP=$compositor_name`. If it does not, running the two commands suggested in the previous list item will handle it.
+    `< "/proc/$(pidof xdg-desktop-portal)/environ" tr '\0' '\n' | grep '^XDG_CURRENT_DESKTOP='` should print `XDG_CURRENT_DESKTOP=$compositor_name`. If it does not, running the commands suggested in the previous list item will handle it.
 
     If multiple portals are installed (GNOME, KDE, xdpw, etc), the xdp service looks at the `XDG_CURRENT_DESKTOP` env var to know which portal to use. Just like the `WAYLAND_DISPLAY` env var above, this env var needs to be defined on the xdp service. Technically this is only necessary if you have multiple portals installed, but it's a good idea to set it anyway.
 
