@@ -45,7 +45,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     Replace the "$compositor_name" in `XDG_CURRENT_DESKTOP=$compositor_name` with the name of your compositor, according to what it's called in the `UseIn=` line of [`/usr/share/xdg-desktop-portal/portals/wlr.portal`.](https://github.com/emersion/xdg-desktop-portal-wlr/blob/master/wlr.portal) That is, `XDG_CURRENT_DESKTOP=sway` for sway, `XDG_CURRENT_DESKTOP=Wayfire` for wayfire, and `XDG_CURRENT_DESKTOP=river` for river.
 
-    You should use your compositor's method for autostart commands to run those two commands when the compositor starts:
+    You should use your compositor's method for autostart commands to run those commands when the compositor starts:
 
     - For sway, put them in a script that is `exec`d from your sway config. Because the two commands must run in sequence, you should put them in a script rather than `exec`ing them individually, since sway runs individual `exec`'d commands in parallel.
 
