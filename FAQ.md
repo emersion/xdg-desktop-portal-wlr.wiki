@@ -79,6 +79,7 @@ This could be one of many things:
   - You haven't set XDG_SESSION_TYPE=wayland before starting your browser
   - You haven't set the appropriate chrome://flags flag (chromium only)
   - pipewire-media-session daemon is not installed (some distros package it separately)
+  - You started pipewire before starting your Wayland session (for example using systemd user unit file). Make sure pipewire process knows about WAYLAND_DISPLAY environment variable.
   - ~~You haven't started xdpw with the appropriate pixelformat workaround CLI
   option ([to be fixed in the future])~~
     - This was fixed in [PR #33]
