@@ -73,20 +73,10 @@ You can read more about this
 
 ## When I try to share my screen in the browser, I get nothing / a black screen.
 
-This could be one of many things:
+This could be one of many things. Look at [troubleshooting checklist](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/%22It-doesn't-work%22-Troubleshooting-Checklist) first.
 
-  - Your browser isn't built with the RTC_USE_PIPEWIRE=true flag
-  - You haven't set XDG_SESSION_TYPE=wayland before starting your browser
-  - You haven't set the appropriate chrome://flags flag (chromium only)
-  - pipewire-media-session daemon is not installed (some distros package it separately)
-  - You started pipewire before starting your Wayland session (for example using systemd user unit file). Make sure pipewire process knows about WAYLAND_DISPLAY environment variable.
-  - ~~You haven't started xdpw with the appropriate pixelformat workaround CLI
-  option ([to be fixed in the future])~~
-    - This was fixed in [PR #33]
-
-You should read the [screencast compatibility guide] first, specifically the
-WebRTC section. Come see us in #sway on freenode if you think you have an issue
-beyond what is covered here.
+Come see us in #sway on libera.chat if you think you have an issue
+beyond what is covered there.
 
 ## How do I run xdpw?
 
