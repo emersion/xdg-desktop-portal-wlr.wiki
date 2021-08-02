@@ -5,7 +5,7 @@
 You probably want to put
 
 ```
-exec "systemctl --user import-environment"
+exec "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"
 ```
 
 at the bottom of your sway config (or another compositor's equivalent), assuming the compositor itself is launched with `XDG_CURRENT_DESKTOP` set. Our suggestion is to launch your compositor with a wrapper script that sets this variable and any others specific to sway/wayland. Alternative approaches are discussed below. There is also a step-by-step [troubleshooting guide](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/%22It-doesn't-work%22-Troubleshooting-Checklist) if you don't care about the details.
