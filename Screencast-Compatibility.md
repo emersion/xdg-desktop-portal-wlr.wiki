@@ -31,7 +31,7 @@ versions of `wlroots` and `systemd` are in use.
   </thead>
   <tbody>
     <tr>
-      <td rowspan=4>Arch</td>
+      <td rowspan=3>Arch</td>
       <td>
         <a href='https://www.archlinux.org/packages/extra/x86_64/chromium/'>
           chromium
@@ -54,18 +54,6 @@ versions of `wlroots` and `systemd` are in use.
       <td>Yes</td>
       <td>
         Minimal patch against hg trunk. Daily builds available from <a href='https://lonewolf.pedrohlc.com/chaotic-aur'>chaotic-aur</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href='https://aur.archlinux.org/packages/fedora-firefox-wayland-bin/'>
-          fedora-firefox-wayland-bin
-        </a>
-      </td>
-      <td>Yes</td>
-      <td>
-        Tested version 75.0, Present in AUR only, takes the binary Firefox
-        package from Fedora and repacks it for Arch
       </td>
     </tr>
     <tr>
