@@ -14,7 +14,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     `systemctl --user status pipewire.socket pipewire` should show `active (running)` for both.
 
-    If you installed PipeWire just for the sake of xdpw, make sure to run `systemctl --user enable pipewire.socket` so that it starts automatically when you log in.
+    If you installed PipeWire just for the sake of xdpw, make sure to run `systemctl --user enable pipewire.socket` so that it starts automatically on demand.
 
 1. Is the Pipewire Multimedia Session Manager service running?
 
