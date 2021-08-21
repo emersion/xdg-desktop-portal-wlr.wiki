@@ -61,7 +61,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     It's also a good idea to define `XDG_CURRENT_DESKTOP=$compositor_name` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
 
-**Other known problems**
+#### Other known problems
 
 "I tried setting the `XDG_CURRENT_DESKTOP=$compositor_name` but screensharing still does not work." Have you tried running your compositor with `dbus-run-session`? If you are using sway, try running it with `XDG_CURRENT_DESKTOP=sway dbus-run-session sway`. If you are using a display manager, edit `/usr/share/wayland-sessions/sway.desktop` like so:
 
