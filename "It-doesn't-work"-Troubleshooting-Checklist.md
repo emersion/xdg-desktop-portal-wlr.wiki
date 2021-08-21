@@ -60,3 +60,15 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
     If multiple portals are installed (GNOME, KDE, xdpw, etc), the xdp service looks at the `XDG_CURRENT_DESKTOP` env var to know which portal to use. Just like the `WAYLAND_DISPLAY` env var above, this env var needs to be defined on the xdp service. Technically this is only necessary if you have multiple portals installed, but it's a good idea to set it anyway.
 
     It's also a good idea to define `XDG_CURRENT_DESKTOP=$compositor_name` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
+
+**Other known problems**
+
+"I tried setting the `XDG_CURRENT_DESKTOP=$compositor_name` but screensharing still does not work." Have you tried running your compositor with `dbus-run-session`? If you are using sway, try running it with `XDG_CURRENT_DESKTOP=sway dbus-run-session sway`. If you are using a display manager, edit `/usr/share/wayland-sessions/sway.desktop` like so:
+
+```
+[Desktop Entry]
+Name=Sway
+Comment=An i3-compatible Wayland compositor
+Exec=env XDG_CURRENT_DESKTOP=sway dbus-run-session sway
+Type=Application
+```
