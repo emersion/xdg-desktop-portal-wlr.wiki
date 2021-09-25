@@ -92,7 +92,7 @@ chooser_cmd=slurp -f %o -or
 chooser_type=simple
 ```
 
-There might be a need to add this line on the last line of the config of `river` and the beginning of the line of the config on sway:
+There might be a need to add this line on the last line of the config of `river` and the beginning of the line of the config on `sway`:
 
 `exec dbus-update-activation-environment DISPLAY I3SOCK SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=$nameofcompositor`
 
