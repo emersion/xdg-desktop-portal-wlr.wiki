@@ -51,7 +51,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     - For Wayfire, TODO EDIT ME IF YOU KNOW HOW.
 
-    - For river, TODO EDIT ME IF YOU KNOW HOW.
+    - For river, same as sway, you should put them on a separate script or you can put them on the last line of the overall config where it will be last executed.
 
 1. Does the xdp service know what your compositor is?
 
