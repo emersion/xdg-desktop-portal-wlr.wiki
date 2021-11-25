@@ -39,9 +39,8 @@ versions of `wlroots` and `systemd` are in use.
       </td>
       <td>Yes</td>
       <td>
-        Tested version 81.0.4044.122, requires a feature toggle set in
-        chrome://flags search for pipewire to find it. Requires libpipewire02 installed.
-        If the screen capture appears blank, install pipewire-media-session
+        Tested version 96.0.4664.45, requires a feature toggle set in chrome://flags search for pipewire to find it.
+        Requires `xdg-desktop-portal` and `xdg-desktop-portal-wlr` installed
         (<a href="https://wiki.archlinux.org/index.php/PipeWire#WebRTC_screen_sharing">ArchWiki</a>).
       </td>
     </tr>
