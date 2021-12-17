@@ -18,11 +18,17 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
 1. Is the Pipewire Multimedia Session Manager service running?
 
-    `systemctl --user status pipewire-media-session` should show `active (running)`.
+    One of:
 
-    If the service does not exist, your distro may package it as a separate package named something like `pipewire-media-session`. Screencasts will be stuck in the "paused" state without a session manager.
+    - `systemctl --user status pipewire-media-session`
 
-    If you installed PipeWire just for the sake of xdpw, make sure to run `systemctl --user enable pipewire-media-session` so that it starts automatically when you log in.
+    - `systemctl --user status wireplumber`
+
+    ... should show `active (running)`.
+
+    If the service does not exist, your distro may package it as a separate package named something like `pipewire-media-session` or `wireplumber` + `wireplumber-audio`. Screencasts will be stuck in the "paused" state without a session manager.
+
+    If you installed PipeWire just for the sake of xdpw, you may need to run `systemctl --user enable pipewire-media-session` so that it starts automatically when you log in. For wireplumber on some distros (such as OpenSUSE Tumbleweed), this isn't necessary since wireplumber.service has a WantedBy= relationship on pipewire.service by default, so check what your distro does.
 
 1. Is the xdp service running?
 
