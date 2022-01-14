@@ -117,7 +117,7 @@ versions of `wlroots` and `systemd` are in use.
           <li>gui-wm/sway-1.4-r2</li>
           <li>www-client/firefox-78.0.2[screencast]</li>
         </ul>
-        Use xdp-screen-cast.py to make sure that xdg-desktop-portal and xdg-desktop-portal-wlr are running and work.<br>
+        Use <a href='https://gitlab.gnome.org/-/snippets/19'>xdp-screen-cast.py</a> to make sure that xdg-desktop-portal and xdg-desktop-portal-wlr are running and work.<br>
         Requires the "screencast" USE-flag to be set for Firefox:  
         <code>mkdir -p /etc/portage/package.use && echo 'www-client/firefox screencast' >> /etc/portage/package.use/firefox</code>
       </td>
