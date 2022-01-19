@@ -212,6 +212,12 @@ upstream. Many closed source Electron apps (MS VSCode, MS Teams, Slack, etc.)
 still may not be built using a new enough version of Electron or the correct
 flags for this feature (or wayland support in general) to work out of the box.
 
+## OBS
+ 
+[OBS Studio version 27.0.0](https://github.com/obsproject/obs-studio/releases/tag/27.0.0) introduced official PipeWire screen capture support. Make sure xdg-desktop-portal-wlr and PipeWire are running properly and add a "Screen Capture (PipeWire)" source in OBS.
+
+For older versions, see [obs-xdg-portal](#obs-xdg-portal)
+
 ## obs-xdg-portal
 
 source: https://gitlab.gnome.org/feaneron/obs-xdg-portal/
