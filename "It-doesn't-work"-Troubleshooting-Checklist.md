@@ -67,6 +67,12 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     It's also a good idea to define `XDG_CURRENT_DESKTOP=$compositor_name` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
 
+1. Does the screencast starts, but the recording stays black or receives no image?
+
+    Clients might not support the same format. Please run https://gist.github.com/columbarius/50239ea3c4c70df8f240aa50f88e801a and check if entries with `"type": "PipeWire:Interface:Port"` have the property `.params.Format` and if not check if `.params.EnumFormat` contains an entry compatible with the corresponding block from xdpw.
+
+    Please add the output of the script when opening an issue.
+
 #### Other known problems
 
 "I tried setting the `XDG_CURRENT_DESKTOP=$compositor_name` but screensharing still does not work." Have you tried running your compositor with `dbus-run-session`? If you are using sway, try running it with `XDG_CURRENT_DESKTOP=sway dbus-run-session sway`. If you are using a display manager, edit `/usr/share/wayland-sessions/sway.desktop` like so:
