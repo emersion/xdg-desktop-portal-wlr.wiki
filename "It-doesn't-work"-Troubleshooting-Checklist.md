@@ -55,7 +55,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     - For sway, put them in a script that is `exec`d from your sway config. Because the commands must run in sequence, you should put them in a script rather than `exec`ing them individually, since sway runs individual `exec`'d commands in parallel.
 
-    - For Wayfire, TODO EDIT ME IF YOU KNOW HOW.
+    - For Wayfire, add a new `a0 = <command>` (or another number if 0 is already taken) line under the `[autostart]` heading in your Wayfire config file, with `<command>` as the path to the script. If you prefer to use `wcm`, open it and add a new entry in the Autostart section with the path to the script.
 
     - For river, same as sway, you should put them on a separate script or you can put them on the last line of the overall config where it will be last executed.
 
