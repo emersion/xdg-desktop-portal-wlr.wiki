@@ -178,7 +178,7 @@ versions of `wlroots` and `systemd` are in use.
       <td>Works out of the box since package version 84.0-1.</td>
     </tr>
     <tr>
-      <td rowspan=2>Ubuntu 20.04</td>
+      <td rowspan=2>Ubuntu</td>
       <td>
         <a href='https://salsa.debian.org/chromium-team/chromium/'>
           chromium
@@ -194,7 +194,7 @@ versions of `wlroots` and `systemd` are in use.
         </a>
       </td>
       <td>Yes</td>
-      <td>Ubuntu lacks support for a lot of the needed libraries. The available <code>xdg-portal-desktop</code> is not compiled with screencast support, there is no <code>xdg-desktop-portal-wlr</code> and only pipewire 0.2 is available but if the libraries are compiled manually, firefox works out of the box since package version 84.0-1.</td>
+      <td>Ubuntu 20.04 lacks support for a lot of the needed libraries. The available <code>xdg-portal-desktop</code> is not compiled with screencast support, there is no <code>xdg-desktop-portal-wlr</code> and only pipewire 0.2 is available but if the libraries are compiled manually, firefox works out of the box since package version 84.0-1. Newer releases including 22.04 include pipewire 0.3, so should work (not tested).</td>
     </tr>
   </tbody>
 </table>
