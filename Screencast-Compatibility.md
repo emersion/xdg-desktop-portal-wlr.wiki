@@ -73,8 +73,8 @@ versions of `wlroots` and `systemd` are in use.
           chromium
         </a>
       </td>
-      <td>No</td>
-      <td>APKBUILD doesn't contain RTC_USE_PIPEWIRE=true flag</td>
+      <td>Yes</td>
+      <td>APKBUILD now contains RTC_USE_PIPEWIRE=true flag. Still need to toggle the flag <code>enable-webrtc-pipewire-capturer</code>.</td>
     </tr>
     <tr>
       <td>
