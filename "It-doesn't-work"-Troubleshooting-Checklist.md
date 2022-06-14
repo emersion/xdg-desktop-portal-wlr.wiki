@@ -49,7 +49,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
     systemctl --user start pipewire-media-session
     ```
 
-    Replace the "$compositor_name" in `XDG_CURRENT_DESKTOP=$compositor_name` with the name of your compositor, according to what it's called in the `UseIn=` line of [`/usr/share/xdg-desktop-portal/portals/wlr.portal`.](https://github.com/emersion/xdg-desktop-portal-wlr/blob/master/wlr.portal) That is, `XDG_CURRENT_DESKTOP=sway` for sway, `XDG_CURRENT_DESKTOP=Wayfire` for wayfire, and `XDG_CURRENT_DESKTOP=river` for river.
+    Replace the "$compositor_name" in `XDG_CURRENT_DESKTOP=$compositor_name` with the name of your compositor, according to what it's called in the `UseIn=` line of [`/usr/share/xdg-desktop-portal/portals/wlr.portal`.](https://github.com/emersion/xdg-desktop-portal-wlr/blob/master/wlr.portal) That is, `XDG_CURRENT_DESKTOP=sway` for sway, `XDG_CURRENT_DESKTOP=Wayfire` for wayfire, and `XDG_CURRENT_DESKTOP=river` for river. Replace `pipewire-media-session` with `wireplumber` if that's what you're using.
 
     You should use your compositor's method for autostart commands to run those commands when the compositor starts:
 
