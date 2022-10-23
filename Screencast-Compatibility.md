@@ -225,9 +225,12 @@ correctly with
 
 ## gnome-network-displays
 
-source: https://github.com/benzea/gnome-network-displays
+source: https://gitlab.gnome.org/GNOME/gnome-network-displays
 
-Unknown, needs testing.
+```
+dbus: app_id: org.gnome.NetworkDisplays
+dbus: non-monitor cast requested, not replying`
+```
 
 ## xdp+gstreamer python script
 
