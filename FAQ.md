@@ -90,6 +90,10 @@ when xdg-desktop-portal forwards us a request.
 As long as you have the systemd service file installed and have the correct
 value set for XDG_CURRENT_DESKTOP, you don't need to do anything.
 
+If you want to run xdpw manually (eg. for debugging reasons) please note, that 
+it is usually installed into `/usr/lib`, `/usr/libexec` or a similar directory 
+which is not in the usual `$PATH`. Please query your package manager, if in doubt.
+
 ## But I need to use a CLI flag, why can't I just run xdpw directly?
 
 Many flags now have corresponding config file entries. This is the preferred
