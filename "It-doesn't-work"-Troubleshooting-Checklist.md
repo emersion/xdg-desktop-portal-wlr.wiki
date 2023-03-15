@@ -85,6 +85,8 @@ Exec=env XDG_CURRENT_DESKTOP=sway dbus-run-session sway
 Type=Application
 ```
 
+In sway, make sure you did not set `output HDMI-A-1 render_bit_depth 10`. Screen capturing only works with 8-bit color space
+
 # Non-systemd distributions
 
 # runit
