@@ -51,15 +51,12 @@ reason xdpw cannot create multiple simultaneous streams of different outputs.
 
 ## Will this let me share my screen in Zoom?
 
-For the web-based client, yes it will. For the native linux app, no, they use a
-Gnome specific API that this project does not seek to emulate.
-
-If this is something you care about, please leave [feedback for zoom], suggest
-an improvement for the Linux client, and ask them to support the
-xdg-desktop-portal screencast API instead of the private Gnome one.
-
-You may want to experiment with something like [gnome-dbus-emulation-wlr], but
-we do not directly support that project.
+For the web-based client, yes it will. For the native linux app, only with
+v5.10 and newer. Prior to Zoom v5.10, they used a Gnome specific API that
+this project does not seek to emulate. However, to use it, you will need
+to launch Zoom with `XDG_CURRENT_DESKTOP=GNOME` to trick Zoom into believing
+it is running on Gnome, which enables Zoom's desktop-agnostic implementation
+that uses the xdg-desktop-portal screencast API.
 
 ## Will this let me share my screen in $electron-app?
 
@@ -135,8 +132,6 @@ To understand the available options, you can run
 `/usr/lib/xdg-desktop-portal-wlr --help`
 
 [PipeWire]: https://gitlab.freedesktop.org/pipewire/pipewire
-[feedback for zoom]: https://zoom.us/feed
-[gnome-dbus-emulation-wlr]: https://gitlab.com/jamedjo/gnome-dbus-emulation-wlr
 [better output selection]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/12
 [screencast compatibility guide]: https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility
 [to be fixed in the future]: https://github.com/emersion/xdg-desktop-portal-wlr/issues/23
