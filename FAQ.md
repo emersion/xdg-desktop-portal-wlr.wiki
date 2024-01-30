@@ -53,10 +53,12 @@ reason xdpw cannot create multiple simultaneous streams of different outputs.
 
 For the web-based client, yes it will. For the native linux app, only with
 v5.10 and newer. Prior to Zoom v5.10, they used a Gnome specific API that
-this project does not seek to emulate. However, to use it, you will need
-to launch Zoom with `XDG_CURRENT_DESKTOP=GNOME` to trick Zoom into believing
-it is running on Gnome, which enables Zoom's desktop-agnostic implementation
-that uses the xdg-desktop-portal screencast API.
+this project does not seek to emulate.
+
+However, to use screensharing with Zoom v5.10+, you will need to launch Zoom
+with `XDG_CURRENT_DESKTOP=GNOME` to trick Zoom into believing it is running
+on Gnome, which enables Zoom's desktop-agnostic implementation that uses the
+xdg-desktop-portal screencast API.
 
 ## Will this let me share my screen in $electron-app?
 
