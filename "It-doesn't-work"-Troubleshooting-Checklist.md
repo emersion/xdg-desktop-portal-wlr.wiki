@@ -67,6 +67,12 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     It's also a good idea to define `XDG_CURRENT_DESKTOP=$compositor_name` in the shell that you used to start your compositor, because some applications also benefit from having the env var set.
 
+1. Is the `$compositor_name-portals.conf` available in one of the locations documented in [`portals.conf(5)`](https://man.archlinux.org/man/portals.conf.5)? 
+
+   xdg-desktop-portal 1.18 has switched to a new configuration format, where preferred portal implementations should be defined for each compositor in `$compositor_name-portals.conf`. Your distribution may already have included the configuration for your compositor, but if that's not the case, please create one in `~/.config/xdg-desktop-portal/$compositor_name-portals.conf`. [`contrib/wlroots-portals.conf`](https://github.com/emersion/xdg-desktop-portal-wlr/blob/master/contrib/wlroots-portals.conf) can be used as an example.
+
+   Any entry in the `XDG_CURRENT_DESKTOP` can be used to find the portals.conf. E.g for `XDG_CURRENT_DESKTOP=sway;wlroots` xdp service will look for `sway-portals.conf` and `wlroots-portals.conf` and apply first available.
+
 1. Does the screencast starts, but the recording stays black or receives no image?
 
     Clients might not support the same format. Please run https://gist.github.com/columbarius/50239ea3c4c70df8f240aa50f88e801a and check if entries with `"type": "PipeWire:Interface:Port"` have the property `.params.Format` and if not check if `.params.EnumFormat` contains an entry compatible with the corresponding block from xdpw.
