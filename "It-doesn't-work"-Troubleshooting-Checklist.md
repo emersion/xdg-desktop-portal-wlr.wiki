@@ -30,7 +30,7 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     If you installed PipeWire just for the sake of xdpw, you may need to run `systemctl --user enable pipewire-media-session` so that it starts automatically when you log in. For wireplumber on some distros (such as OpenSUSE Tumbleweed), this isn't necessary since wireplumber.service has a WantedBy= relationship on pipewire.service by default, so check what your distro does.
 
-1. Is the xdp service running?
+1. Is the xdg service running?
 
     `systemctl --user status xdg-desktop-portal` should show `active (running)`.
 
