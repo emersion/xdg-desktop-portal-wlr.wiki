@@ -37,17 +37,6 @@ install the libraries from PipeWire 0.2 in addition to the full PipeWire 0.3
 package. Some distros provide compat packages (libpipewire02 in the case of
 Arch Linux), to support these older clients.
 
-## Will this let me share individual windows?
-
-No, only entire outputs. In the future this may be supported in some
-capacity by allowing selection of regions of the screen, but we have
-no development timeline. See <https://github.com/emersion/xdg-desktop-portal-wlr/issues/107>.
-
-## Will this let me share all of my outputs/displays at once?
-
-Not yet, no. It will likely never create a single stream that combines all of
-your outputs, but once we implement [better output selection], there is no
-reason xdpw cannot create multiple simultaneous streams of different outputs.
 
 ## Will this let me share my screen in Zoom?
 
