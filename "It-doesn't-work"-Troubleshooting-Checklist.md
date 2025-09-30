@@ -79,6 +79,10 @@ This page contains a checklist to verify you've set up xdg-desktop-portal-wlr an
 
     Please add the output of the script when opening an issue.
 
+1. Does the screencast timeout with pipewire node id at -1?
+
+    If the recording receives no image and xdg-desktop-portal-wlr reports that the pipewire node id is -1, try again after connecting an external display. This may trigger screen capture to start working with any display even without that external display connected.
+
 #### Other known problems
 
 "I tried setting the `XDG_CURRENT_DESKTOP=$compositor_name` but screensharing still does not work." Have you tried running your compositor with `dbus-run-session`? If you are using sway, try running it with `XDG_CURRENT_DESKTOP=sway dbus-run-session sway`. If you are using a display manager, edit `/usr/share/wayland-sessions/sway.desktop` like so:
