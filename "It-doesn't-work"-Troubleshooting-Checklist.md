@@ -118,6 +118,6 @@ chooser_type=simple
 
 There might be a need to add this line on the last line of the config of `river` and the beginning of the line of the config on `sway`:
 
-`exec dbus-update-activation-environment DISPLAY I3SOCK SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=$nameofcompositor`
+`exec dbus-update-activation-environment DISPLAY I3SOCK SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=[name of compositor]`
 
 This will make dbus read your env vars properly and also `xdg-desktop-portal-wlr` to work.
