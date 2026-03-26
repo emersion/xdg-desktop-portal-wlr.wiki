@@ -1,1 +1,0 @@
-Screenshare downt working in flatpak chromium
