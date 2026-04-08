@@ -202,7 +202,7 @@ when running electron to take advantage of this.
 
 For pipewire support, the `--enable-features=WebRTCPipeWireCapturer` flag
 will also be required on Electron until that flag is removed from Chromium
-upstream. Many closed source Electron apps (MS VSCode, MS Teams, Slack, etc.)
+upstream. Many closed source Electron apps (Discord, Zoom, MS Teams, Slack, etc.)
 still may not be built using a new enough version of Electron or the correct
 flags for this feature (or wayland support in general) to work out of the box.
 
