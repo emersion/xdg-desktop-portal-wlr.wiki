@@ -60,7 +60,7 @@ You can read more about this
 
 ## When I try to share my screen in the browser, I get nothing / a black screen.
 
-This could be one of many things. Look at [troubleshooting checklist](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/%22It-doesn't-work%22-Troubleshooting-Checklist) first.
+This could be one of many things. Look at [troubleshooting checklist](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Troubleshooting-Checklist) first.
 
 Come see us in #sway on libera.chat if you think you have an issue
 beyond what is covered there.
