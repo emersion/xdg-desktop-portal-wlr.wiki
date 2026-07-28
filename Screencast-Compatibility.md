@@ -46,17 +46,6 @@ versions of `wlroots` and `systemd` are in use.
     </tr>
     <tr>
       <td>
-        <a href='https://aur.archlinux.org/packages/firefox-wayland-hg/'>
-          firefox-wayland-hg
-        </a>
-      </td>
-      <td>Yes</td>
-      <td>
-        Minimal patch against hg trunk. Daily builds available from <a href='https://lonewolf.pedrohlc.com/chaotic-aur'>chaotic-aur</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
         <a href='https://www.archlinux.org/packages/extra/x86_64/firefox/'>
           firefox
         </a>
