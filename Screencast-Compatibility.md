@@ -31,7 +31,7 @@ versions of `wlroots` and `systemd` are in use.
   </thead>
   <tbody>
     <tr>
-      <td rowspan=3>Arch</td>
+      <td rowspan=2>Arch</td>
       <td>
         <a href='https://www.archlinux.org/packages/extra/x86_64/chromium/'>
           chromium
